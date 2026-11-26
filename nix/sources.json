@@ -3,54 +3,54 @@
     "designcraft": {
       "appimage": {
         "aarch64-linux": {
-          "hash": "sha256-FOZBLMixVjNXHAsJhpuJ8j6irGGz5oGbOyYoTpK2hpM=",
-          "url": "https://github.com/storytold/designcraft/releases/download/v0.20.1/designcraft-0.20.1-linux-aarch64.AppImage"
+          "hash": "sha256-UTvvbRhMLngzDSZJC+f3xJVQTKr4j6i2FJAZKo+wPnk=",
+          "url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.AppImage"
         },
         "x86_64-linux": {
-          "hash": "sha256-+db9a7GkIYUCQ8DUvkQjVxOp7Fsm+L8dW6h6/Pj5FTQ=",
-          "url": "https://github.com/storytold/designcraft/releases/download/v0.20.1/designcraft-0.20.1-linux-x86_64.AppImage"
+          "hash": "sha256-uwj2OcoDbaDScayh8fTJvXEUFcT34IW8G/Qtex9uDAM=",
+          "url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.AppImage"
         }
       },
-      "cargoHash": "sha256-BmlQ/G1pBW34W13sTz8jPi/kbzrtB5ZcTyrNOXgpidE=",
+      "cargoHash": "sha256-Ywce1EXWn9xMJSLpjoouWIdVOKR//yHye4GLJc0ZvXU=",
       "craftFonts": {
         "hash": "sha256-jZ3VBAJDofB6RvsS7GGV5lLT4xiShIjpz5XHBCD2oUc=",
         "rev": "b076417b5880bd4154bd22f00695b1d28c6bea83"
       },
       "craftI18n": null,
-      "date": "2026-11-12",
+      "date": "2026-11-23",
       "fetched": [],
       "src": {
-        "hash": "sha256-rsQfF66CymQ46Ty+RG76A46d6mD8HcMHCOH9EE6sog4=",
-        "rev": "33a467872268c98536231491865b4011b0275b17"
+        "hash": "sha256-3uAGBkGuzy0MXbgX22fyTQoJjnBamxfX6dBD9xJ/b2Q=",
+        "rev": "7470feae15b824534c842b7888952e63f6493003"
       },
-      "tag": "v0.20.1",
-      "version": "0.20.1"
+      "tag": "v0.21.1",
+      "version": "0.21.1"
     },
     "effectcraft": {
       "appimage": {
         "aarch64-linux": {
-          "hash": "sha256-iYmPo0buXFmzgV8k2zGBeMojpLWTdpvdhA2oH3L00G8=",
-          "url": "https://github.com/storytold/effectcraft/releases/download/v0.24.1/effectcraft-0.24.1-linux-aarch64.AppImage"
+          "hash": "sha256-esL7nvN6kcdCUTTx8LjqwHkaUxk0klKY3tA9och+xsw=",
+          "url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.AppImage"
         },
         "x86_64-linux": {
-          "hash": "sha256-n4oWz3QUfJ4qw7ZfpvW+lqPhDq2S3fCNVE9dOZCtZNw=",
-          "url": "https://github.com/storytold/effectcraft/releases/download/v0.24.1/effectcraft-0.24.1-linux-x86_64.AppImage"
+          "hash": "sha256-faFPXKggJ+LLcJ3JGAbHDOQf9DKt8n0tCjeInSG3obo=",
+          "url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.AppImage"
         }
       },
-      "cargoHash": "sha256-TyxQTE247lH2Q1vUJQZudrYSHx7DS+DF5ZfbUUpB/XI=",
+      "cargoHash": "sha256-CBcFe+ceuQhsU4SNd48096EBbNfqvT86UANGr8kXBhM=",
       "craftFonts": {
         "hash": "sha256-OWegmkrjwP6YP8NoV4i8V+GH2lKMS1XqDe24zFOc4yw=",
         "rev": "bfcbf714e45a3ea8e98f88ab2b7971372a576414"
       },
       "craftI18n": null,
-      "date": "2026-11-12",
+      "date": "2026-11-23",
       "fetched": [],
       "src": {
-        "hash": "sha256-dtqPop1xmtd/duzJt02QCZj5zrtVtyvUI8hj4TbeSkc=",
-        "rev": "582344dd4ef462362c02e56e3094de7af01847ab"
+        "hash": "sha256-KgWUNQ5GTgGeQoH6oDbLOq552ZNjiHE1cKo+Cx8s9wg=",
+        "rev": "f5ce0dc56803a47ea9e483f400ab1c24426caa50"
       },
-      "tag": "v0.24.1",
-      "version": "0.24.1"
+      "tag": "v0.25.1",
+      "version": "0.25.1"
     },
     "filmcraft": {
       "appimage": {
@@ -107,24 +107,24 @@
     "pdfcraft": {
       "appimage": {
         "aarch64-linux": {
-          "hash": "sha256-40oTbx+aP+q9taTqj4+6G7PlrFTzliSQ5+BB/c9Y318=",
-          "url": "https://github.com/storytold/pdfcraft/releases/download/v0.21.1/pdfcraft-0.21.1-linux-aarch64.AppImage"
+          "hash": "sha256-ft4cKApbJ+muMlI/553krrfY9C8V+8i4VpcZ3b75+p0=",
+          "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-linux-aarch64.AppImage"
         },
         "x86_64-linux": {
-          "hash": "sha256-cwJ2zamt2z1I8mxgJobRj8W8Dr42CmCi9SLXDP1CjSE=",
-          "url": "https://github.com/storytold/pdfcraft/releases/download/v0.21.1/pdfcraft-0.21.1-linux-x86_64.AppImage"
+          "hash": "sha256-dx9hsHqvjMF+c8sfk/vohSbyewqoL/MtBxDiw3X0kkg=",
+          "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-linux-x86_64.AppImage"
         }
       },
-      "cargoHash": "sha256-sjnRF9WVDRPrgEgwZEyVIEk3qq3Erkv9cBtlkgb52lc=",
+      "cargoHash": "sha256-1cPcxGa8I25Heg8uzY4r3KwYgyPJEzkONjzDSIhythw=",
       "craftFonts": {
         "hash": "sha256-jZ3VBAJDofB6RvsS7GGV5lLT4xiShIjpz5XHBCD2oUc=",
         "rev": "b076417b5880bd4154bd22f00695b1d28c6bea83"
       },
       "craftI18n": {
-        "hash": "sha256-KTP2u+/3LHry7fOLUpv+UOXDBU7LZI5+1U9605jXtT4=",
-        "rev": "575cfdef63227b14daf173b8cc87928bfdfa325e"
+        "hash": "sha256-QJOvvvch76mGULeU9SDe9MA31TKH3DiiwfzOaDLZK3E=",
+        "rev": "866aff71dd63d8369eb100b9c432b5af1400c22a"
       },
-      "date": "2026-11-12",
+      "date": "2026-11-23",
       "fetched": [
         {
           "hash": "sha256-KKlSnH0LtNxR9L9cEWo9Fu8kegUvdZFGZ2jd9WP9HPU=",
@@ -140,11 +140,11 @@
         }
       ],
       "src": {
-        "hash": "sha256-2X2ixtr7mxHRpfhcGghKUO7ib0SFBruBmQPIlTFZ8Ds=",
-        "rev": "b503b2e62dfeec5598f344e4e287d9c9cbdb34fa"
+        "hash": "sha256-6v1x0XPMBkeZfQviH0S9V1KG3jFNCbAAtFHkugtWZ2g=",
+        "rev": "ac140f809d554981a5276d748e6193fcf4d4bdfa"
       },
-      "tag": "v0.21.1",
-      "version": "0.21.1"
+      "tag": "v0.22.0",
+      "version": "0.22.0"
     },
     "photocraft": {
       "appimage": {
