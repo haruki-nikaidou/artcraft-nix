@@ -55,28 +55,28 @@
     "filmcraft": {
       "appimage": {
         "aarch64-linux": {
-          "hash": "sha256-01n404onNLdqscIL954gzR+uIN3CrorpVTMOzHcNMZ8=",
-          "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.AppImage"
+          "hash": "sha256-PZas1k0l+NYWkOtyOYxVp52UfvQaZ8NdEh0b7J7qcfA=",
+          "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.AppImage"
         },
         "x86_64-linux": {
-          "hash": "sha256-NHm1QTJfDOtjU6gyKvhbbk8U/gNfMiGQkG+NPPijuaU=",
-          "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage"
+          "hash": "sha256-AuSsC2PWfKqpQb3rrGlAhjnc0kiZXxoZ1SW2u8kMkcg=",
+          "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.AppImage"
         }
       },
-      "cargoHash": "sha256-LCZBFSMsuiRbRRuBXGk8cx9AiovlnCZZ08CtvxDzX8A=",
+      "cargoHash": "sha256-Zh9mWINHTHz6mJzuexMMIILpEuECc15XtiEsiUzJwJk=",
       "craftFonts": {
         "hash": "sha256-jZ3VBAJDofB6RvsS7GGV5lLT4xiShIjpz5XHBCD2oUc=",
         "rev": "b076417b5880bd4154bd22f00695b1d28c6bea83"
       },
       "craftI18n": null,
-      "date": "2026-11-28",
+      "date": "2026-12-07",
       "fetched": [],
       "src": {
-        "hash": "sha256-bcvDxOik8E+SOW2+N94RTl+mh/ewDGC3iJRTXiBi39g=",
-        "rev": "1d72183dba1a424c16404741982472f98e294253"
+        "hash": "sha256-cim0WQ84/2qYfCwxuq9BxA2UfxqJ3VIp1DaMgMvqpO0=",
+        "rev": "b2853f13f27f3bafdaf96666f9c5f121bf98f7df"
       },
-      "tag": "v0.21.0",
-      "version": "0.21.0"
+      "tag": "v0.21.1",
+      "version": "0.21.1"
     },
     "lightcraft": {
       "appimage": {
@@ -149,31 +149,31 @@
     "photocraft": {
       "appimage": {
         "aarch64-linux": {
-          "hash": "sha256-5D1N675mzw6idiYJfydWhIF2pVQKPeWSUshd08dpgkY=",
-          "url": "https://github.com/storytold/photocraft/releases/download/v0.23.1/photocraft-0.23.1-linux-aarch64.AppImage"
+          "hash": "sha256-igYDPQrzs0FVZbBbT6pTGzhjAdw0VOubaOc4Jfkh+EA=",
+          "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.AppImage"
         },
         "x86_64-linux": {
-          "hash": "sha256-BXR7PlJ+HgoMHeOZcDYc84yPyn6NPjYB7yCC+w5t0X8=",
-          "url": "https://github.com/storytold/photocraft/releases/download/v0.23.1/photocraft-0.23.1-linux-x86_64.AppImage"
+          "hash": "sha256-mXFV5sDu7IS5ABH10uQJQU1zC55i3BeyA/+xjty4mfo=",
+          "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-x86_64.AppImage"
         }
       },
-      "cargoHash": "sha256-1L3JH41lUlbGF+Jq+XKb9t32EfvTdSpgd0GkkVPMg5E=",
+      "cargoHash": "sha256-fsbGGMrBPgFK6iyuF+yccnrzfPFdP7ETSbJn/Ot0BZI=",
       "craftFonts": {
-        "hash": "sha256-jZ3VBAJDofB6RvsS7GGV5lLT4xiShIjpz5XHBCD2oUc=",
-        "rev": "b076417b5880bd4154bd22f00695b1d28c6bea83"
+        "hash": "sha256-UkHBp/wbax4NqoOQqPRvJ4l3sbv0nG8qV/EqXE6kUAU=",
+        "rev": "cc9269cd8d8258785dac603fba3122e5d2556795"
       },
       "craftI18n": {
-        "hash": "sha256-t42doZzXT2sip6CbtekGU287fRyPU1hP+0BqXpwbuIw=",
-        "rev": "e02939ef009218e81c44e8ec001fbb7603461de4"
+        "hash": "sha256-T6P/kItB/A45BJ3UpPgHFjEBSjLEptAaqYk9mGp2VPs=",
+        "rev": "e56d26244bbac099bfd42e23fb12f78a4be418a7"
       },
-      "date": "2026-11-12",
+      "date": "2026-12-10",
       "fetched": [],
       "src": {
-        "hash": "sha256-EhyYkRRQBvVX6CbSJX8gk4UOi/zHlE/jgC8wYUfm0ew=",
-        "rev": "45066c48292e92229ada3459a83453439514c83d"
+        "hash": "sha256-x9Y8LQIQuoEZyIYXjTjbaD26ZWOEqJMDS4jhPA1+wto=",
+        "rev": "3d66f4ef4448acd3ff969884df052d4b8cacf2f7"
       },
-      "tag": "v0.23.1",
-      "version": "0.23.1"
+      "tag": "v0.24.6",
+      "version": "0.24.6"
     },
     "soundcraft": {
       "appimage": {
@@ -204,28 +204,28 @@
     "vectorcraft": {
       "appimage": {
         "aarch64-linux": {
-          "hash": "sha256-kr2wICF4ep11eY/rgYkA01XiGpivoI020yqdXFGQNMc=",
-          "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.AppImage"
+          "hash": "sha256-KkgE0ezIeH+32zmqIyA3sHwZPl2wtDpSGbt7BZlgKkU=",
+          "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-aarch64.AppImage"
         },
         "x86_64-linux": {
-          "hash": "sha256-KiDo2H95zOlrJtHt7z5e70Sq+lpoe120KXXdRGXc5Tk=",
-          "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.AppImage"
+          "hash": "sha256-3gewiNVkW1x5t0c/FYQTd8ga3krgGG3Gw2SkfNknF0Q=",
+          "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-x86_64.AppImage"
         }
       },
-      "cargoHash": "sha256-BcFnqi6aqCiwZtjcWg84yYv53OpMQiCjquxAdq5Lylc=",
+      "cargoHash": "sha256-WsTk2z40xWDPWxd0X/oDmUnqBd/qy/n+xvy6N7GCIFY=",
       "craftFonts": {
-        "hash": "sha256-jZ3VBAJDofB6RvsS7GGV5lLT4xiShIjpz5XHBCD2oUc=",
-        "rev": "b076417b5880bd4154bd22f00695b1d28c6bea83"
+        "hash": "sha256-bbcpqXxIXlxDBBzYVA+jksKAliTrJxQvZVClhtxboA0=",
+        "rev": "16bbfc3d451fad51971ca3f2a28c1e69e279b67c"
       },
       "craftI18n": null,
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "fetched": [],
       "src": {
-        "hash": "sha256-ghy/ws5FbLHHXQVSOygEvDLVjsHgy4co0nhirJjmElE=",
-        "rev": "b8e28a9f71e78638233896dab6fd709b423c83e5"
+        "hash": "sha256-8tuO9rGVCdVUFtCr0u1x/NREXoJxoNjN6HcrtuZbues=",
+        "rev": "c390b247d77ec5ee50ac5e2bde6acb41c7fa8b9d"
       },
-      "tag": "v0.25.2",
-      "version": "0.25.2"
+      "tag": "v0.25.3",
+      "version": "0.25.3"
     }
   }
 }
